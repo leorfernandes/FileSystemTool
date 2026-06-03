@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "bin",
+    "Type": "Directory",
+    "Size": 0,
+    "CreationTime": "2026-06-02T16:44:42.9468823-07:00",
+    "LastWriteTime": "2026-06-02T16:44:42.9478999-07:00"
+  },
+  {
+    "Name": "jsonOutput",
+    "Type": "Directory",
+    "Size": 0,
+    "CreationTime": "2026-06-02T20:50:02.2987998-07:00",
+    "LastWriteTime": "2026-06-02T21:17:32.59976-07:00"
+  },
+  {
+    "Name": "media",
+    "Type": "Directory",
+    "Size": 0,
+    "CreationTime": "2026-06-02T21:18:40.0879192-07:00",
+    "LastWriteTime": "2026-06-02T21:46:55.7185789-07:00"
+  },
+  {
+    "Name": "obj",
+    "Type": "Directory",
+    "Size": 0,
+    "CreationTime": "2026-06-02T16:43:37.8369032-07:00",
+    "LastWriteTime": "2026-06-02T16:44:42.9488983-07:00"
+  },
+  {
+    "Name": "src",
+    "Type": "Directory",
+    "Size": 0,
+    "CreationTime": "2026-06-02T21:21:29.8916251-07:00",
+    "LastWriteTime": "2026-06-02T21:29:30.9224165-07:00"
+  },
+  {
+    "Name": "testingFolder",
+    "Type": "Directory",
+    "Size": 0,
+    "CreationTime": "2026-06-02T20:42:29.4843415-07:00",
+    "LastWriteTime": "2026-06-02T20:44:19.9226717-07:00"
+  },
+  {
+    "Name": ".gitignore",
+    "Type": ".gitignore",
+    "Size": 96,
+    "CreationTime": "2026-06-02T21:10:54.4050617-07:00",
+    "LastWriteTime": "2026-06-02T21:47:18.350136-07:00"
+  },
+  {
+    "Name": "directory_contents.json",
+    "Type": ".json",
+    "Size": 1750,
+    "CreationTime": "2026-06-02T21:51:31.3634232-07:00",
+    "LastWriteTime": "2026-06-02T21:51:31.3634232-07:00"
+  },
+  {
+    "Name": "directory_summary.json",
+    "Type": ".json",
+    "Size": 88,
+    "CreationTime": "2026-06-02T21:51:31.3656182-07:00",
+    "LastWriteTime": "2026-06-02T21:51:31.3656182-07:00"
+  },
+  {
+    "Name": "FileSystemTool.csproj",
+    "Type": ".csproj",
+    "Size": 253,
+    "CreationTime": "2026-06-02T16:43:36.9637736-07:00",
+    "LastWriteTime": "2026-06-02T16:43:36.9705974-07:00"
+  },
+  {
+    "Name": "README.md",
+    "Type": ".md",
+    "Size": 1640,
+    "CreationTime": "2026-06-02T16:49:37.9115518-07:00",
+    "LastWriteTime": "2026-06-02T21:49:06.1824609-07:00"
+  }
+]

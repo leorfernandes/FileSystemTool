@@ -1,0 +1,9 @@
+# System Files
+obj/
+bin/
+
+# Created Output
+jsonOutput/
+
+# TestingFolder
+testingFolder/
